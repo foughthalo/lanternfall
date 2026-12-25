@@ -1,0 +1,48 @@
+{
+  "storeInfo": {
+    "title": "Lanternfall",
+    "author": "foughthalo",
+    "url": "https://raw.githubusercontent.com/foughthalo/lanternfall/main/lanternfall.unistore",
+    "file": "lanternfall.unistore",
+    "description": "Installs Lanternfall, a card battle game for the 3DS.",
+    "version": 3,
+    "revision": 1
+  },
+  "storeContent": [
+    {
+      "info": {
+        "title": "Lanternfall",
+        "version": "v2",
+        "author": "foughthalo",
+        "category": [
+          "game"
+        ],
+        "console": [
+          "3DS"
+        ],
+        "description": "A card battle game with solo, online and local wireless battles.",
+        "license": "",
+        "last_updated": "2026-12-25 at 21:00 (UTC)",
+        "llm_generation": "yes"
+      },
+      "Lanternfall.cia": {
+        "size": "18 MiB",
+        "script": [
+          {
+            "type": "downloadFile",
+            "file": "https://raw.githubusercontent.com/foughthalo/lanternfall/main/Lanternfall.cia",
+            "output": "/Lanternfall.cia"
+          },
+          {
+            "type": "installCia",
+            "file": "/Lanternfall.cia"
+          },
+          {
+            "type": "deleteFile",
+            "file": "/Lanternfall.cia"
+          }
+        ]
+      }
+    }
+  ]
+}
