@@ -18,3 +18,9 @@ You can also try FBI: **Remote Install**, then **Scan QR Code**. If it shows "In
 ![QR code for FBI](qr.png)
 
 For local battles, install the same version on both consoles.
+
+## Version 3
+
+- Fixes a crash when a battle fills up with troops, most often in Wildfire.
+- Two new troops: **Rattle Lantern** and **Candle Golem**.
+- Both consoles need version 3 to play each other in Local.
